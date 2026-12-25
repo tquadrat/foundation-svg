@@ -12,4 +12,4 @@ Internally, it uses the capabilities provided by the [foundation-xml](https://tq
     </dependency>
     ```
 ---  
-Last updated: 2026-12-24T17:35:54.26261168+01:00[Europe/Berlin]
+Last updated: 2026-12-25T13:00:44.609946159+01:00[Europe/Berlin]
